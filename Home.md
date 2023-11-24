@@ -122,6 +122,7 @@ Todo o processo de teste do site foi realizado em máquina local; as instalaçõ
 ### 8. **Publicação no GitHub Pages:**
 **[Faça o push do projeto para o repositório no GitHub e habilite o GitHub Pages nas configurações do repositório. Isso permitirá que o blog seja publicado online]**
 
+Este requisito pode ser observado acessando: [GitHub Pages](https://jonieloliveira.github.io/)
 
 ***
 
