@@ -41,6 +41,10 @@ A estrutura apresentada é a visualizada na Branch "develop". Na raiz do projeto
 
         * **[Diretório] js:** diretório com os arquivos JavaScript (.js) auxiliares para o funcionamento do Bootstrap.
 
+    * **[Diretório] templates:** diretório com os templates (.html) renderizados pelo Flask. O conteúdo principal escrito em HTML está no arquivo "base.html". Os demais arquivos do diretório são extensões do arquivo "base.html".
+
+
+
 * **[Diretório] wiki:** diretório onde os arquivos desta wiki estão armazenados.
 
 * **[Arquivo] .gitignore:** utilizado para definir quais arquivos/diretórios serão ignorados ao realizar a atualização do conteúdo para o repositório remoto. Nesse projeto o ".gitignore" está configurado para ignorar arquivos/diretórios criados para ambientes virtuais (venv) das máquinas locais.  
