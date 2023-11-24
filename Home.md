@@ -129,6 +129,10 @@ Este requisito pode ser observado acessando: [GitHub Pages](https://jonielolivei
 ### 9. **Documentar como foi feito o procedimento:**
 **[O primeiro post no Wiki/blog deve ser uma documentação de como você pensou e quais os principais procedimentos que realizou para concluir essa atividade]**
 
+A descrição (documentação) de como foi desenvolvido o blog(site) está definida nesse projeto de forma separada do site. Portanto, para acessar essas informações deve-se direcionar para este Wiki.
+
+* **Documentação:** [Wiki](https://github.com/JonielOliveira/JonielOliveira.github.io/wiki/Home)
+* **Blog(site):** [GitHub Pages](https://jonieloliveira.github.io/)
 
 ***
 
