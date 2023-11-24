@@ -94,6 +94,27 @@ Como descrito no item 2 (Estrutura Básica), a estilização do site foi realiza
 ### 7. **Teste Local:**
 **[Teste o blog localmente para verificar se as postagens são geradas corretamente e se o estilo está de acordo com o esperado]**
 
+Todo o processo de teste do site foi realizado em máquina local; as instalações das bibliotecas Python necessárias para o funcionamento do projeto (contidos em "requirements.txt") foram instaladas em ambiente virtual (venv).
+
+* **[raiz] Para criar o ambiente virtual:**
+
+`python -m venv venv`
+
+* **[raiz] Para ativar o ambiente virtual:**
+
+`venv\Scripts\activate`
+
+* **[raiz](venv) Para instalar as dependências:**
+
+`pip install -r requirements.txt`
+
+* **[/development](venv) Para executar o Flask em modo debug:**
+
+`flask run --debug`
+
+* **[/development](venv) Para construir as páginas estáticas com Flask-Frozen:**
+
+`python freeze.py`
 
 ***
 
