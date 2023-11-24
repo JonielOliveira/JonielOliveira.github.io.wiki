@@ -104,15 +104,15 @@ Todo o processo de teste do site foi realizado em máquina local; as instalaçõ
 
 `venv\Scripts\activate`
 
-* **[raiz](venv) Para instalar as dependências:**
+* **[raiz]{venv} Para instalar as dependências:**
 
 `pip install -r requirements.txt`
 
-* **[/development](venv) Para executar o Flask em modo debug:**
+* **[/development]{venv} Para executar o Flask em modo debug:**
 
 `flask run --debug`
 
-* **[/development](venv) Para construir as páginas estáticas com Flask-Frozen:**
+* **[/development]{venv} Para construir as páginas estáticas com Flask-Frozen:**
 
 `python freeze.py`
 
