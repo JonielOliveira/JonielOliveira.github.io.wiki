@@ -2,7 +2,8 @@
 
 ## Passos / Requisitos do Projeto:
 
-### 1. **Configuração do Repositório:**### Crie um novo repositório no GitHub para o seu Wiki e clone-o para o seu ambiente de desenvolvimento local.
+### 1. **Configuração do Repositório:**
+**Crie um novo repositório no GitHub para o seu Wiki e clone-o para o seu ambiente de desenvolvimento local.**
 
 O repositório criado para este projeto é o: [{Repositório}](https://github.com/JonielOliveira/JonielOliveira.github.io). Além do repositório principal existe um fork do repositório dentro da organização [{Fork}](https://github.com/devops-wiki/JonielOliveira.github.io) cria pelos membros do grupo. Membros:
 
