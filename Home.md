@@ -14,8 +14,6 @@ Este projeto tem como finalidade aplicar todos os conhecimentos adquiridos duran
 
 ## Passos / Requisitos do Projeto:
 
-***
-
 ### 1. **Configuração do Repositório:**
 **[Crie um novo repositório no GitHub para o seu Wiki e clone-o para o seu ambiente de desenvolvimento local]**
 
