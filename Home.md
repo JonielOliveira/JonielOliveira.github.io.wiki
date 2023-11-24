@@ -23,17 +23,17 @@ A estrutura básica aplicada ao projeto está apresentada na imagem abaixo:
 
 A estrutura apresentada é a visualizada na Branch "develop". Na raiz do projeto estão os seguintes arquivos/diretórios:
 
-* **[Arquivo] .gitignore:** utilizado para definir quais arquivos/diretórios serão ignorados ao realizar a atualização do conteúdo para o repositório remoto. Nesse projeto o ".gitignore" está configurado para ignorar arquivos/diretórios criados para ambientes virtuais (venv) das máquinas locais.  
-
-* **[Arquivo] README.md:** utilizado para uma descrição do projeto, informando para outras pessoas por que seu projeto é útil, o que elas podem fazer com o projeto e como elas podem usá-lo etc.
-
-* **[Arquivo] requirements.txt:** utilizado para armazenar as informações ralativas as dependências necessárias para a instalação de um determinado módulo. Nesse projeto foi necessário a instalação de 3 módulos: Flask, Markdown2 e Frozen-Flask.
-
 * **[Diretório] .github/workflows:** diretório contendo o workflow "deploy.ml".
 
 * **[Diretório] development:** principal diretório onde os arquivos de de desenvolvimento do blog estão armazenados.
 
 * **[Diretório] wiki:** diretório onde os arquivos desta wiki estão armazenados.
+
+* **[Arquivo] .gitignore:** utilizado para definir quais arquivos/diretórios serão ignorados ao realizar a atualização do conteúdo para o repositório remoto. Nesse projeto o ".gitignore" está configurado para ignorar arquivos/diretórios criados para ambientes virtuais (venv) das máquinas locais.  
+
+* **[Arquivo] README.md:** utilizado para uma descrição do projeto, informando para outras pessoas por que seu projeto é útil, o que elas podem fazer com o projeto e como elas podem usá-lo etc.
+
+* **[Arquivo] requirements.txt:** utilizado para armazenar as informações ralativas as dependências necessárias para a instalação de um determinado módulo. Nesse projeto foi necessário a instalação de 3 módulos: Flask, Markdown2 e Frozen-Flask.
 
 ***
 
