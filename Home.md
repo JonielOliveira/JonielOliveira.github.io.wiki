@@ -41,7 +41,7 @@ A estrutura apresentada é a visualizada na Branch "develop". Na raiz do projeto
 
 * **[Diretório] development:** principal diretório onde os arquivos de de desenvolvimento do blog estão armazenados.
 
-    * **[Diretório] build:** diretório com o conteúdo gerado pelo Frask-Frozen. O Flask-Frozen é utilizado para criar as páginas estáticas a partir dos modelos (templates) do Flask. Nesses projeto é construído as páginas estáticas com os conteúdos dos diretórios "markdown" e "templates". Portanto: "markdown" + "templates" -> "build".
+    * **[Diretório] build:** diretório com o conteúdo gerado pelo Frozen-Flask. O Frozen-Flask é utilizado para criar as páginas estáticas a partir dos modelos (templates) do Flask. Nesses projeto é construído as páginas estáticas com os conteúdos dos diretórios "markdown" e "templates". Portanto: "markdown" + "templates" -> "build".
 
     * **[Diretório] markdown:** diretório com o conteúdo das postagens do site. Cada arquivo markdown (.md) dentro do diretório é uma página distinta.  
 
@@ -57,7 +57,7 @@ A estrutura apresentada é a visualizada na Branch "develop". Na raiz do projeto
 
 * **[Arquivo] app.py:** arquivo Python (.py) com definições de rotas e demais configurações para a construção das páginas dinamicamente pelo Flask.
 
-* **[Arquivo] freeze.py:** arquivo Python (.py) com as configurações e a execução do método freeze() do Flask-Frozen para a construção das páginas estáticas usando as páginas dinamicamente construídas no Flask.
+* **[Arquivo] freeze.py:** arquivo Python (.py) com as configurações e a execução do método freeze() do Frozen-Flask para a construção das páginas estáticas usando as páginas dinamicamente construídas no Flask.
 
 * **[Diretório] wiki:** diretório onde os arquivos desta wiki estão armazenados.
 
@@ -124,7 +124,7 @@ Todo o processo de teste do site foi realizado em máquina local; as instalaçõ
 
 `flask run --debug`
 
-* **[/development]{venv} Para construir as páginas estáticas com Flask-Frozen:**
+* **[/development]{venv} Para construir as páginas estáticas com Frozen-Flask:**
 
 `python freeze.py`
 
