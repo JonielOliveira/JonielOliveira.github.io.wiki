@@ -1,11 +1,8 @@
 # Bem-vindo ao Wiki/blog!
 
 **Instituição:** Ada Tech
-
 **Curso:** Vem Ser Tech - DevOps (iFood)
-
 **Módulo:** Versionamento e Arquivos de Marcação
-
 **Projeto:** Wiki/blog
 
 Este projeto tem como finalidade aplicar todos os conhecimentos adquiridos durante a realização do módulo "Versionamento e Arquivos de Marcação"
