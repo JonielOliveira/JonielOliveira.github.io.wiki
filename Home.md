@@ -1,6 +1,17 @@
-# Bem-vindo(a) ao JonielOliveira.github.io wiki!
+# Bem-vindo ao Wiki/blog!
+
+**Instituição: **Ada Tech
+**Curso:** Vem Ser Tech - DevOps (iFood)
+**Módulo:** Versionamento e Arquivos de Marcação
+**Projeto:** Wiki/blog
+
+Este projeto tem como finalidade aplicar todos os conhecimentos adquiridos durante a realização do módulo "Versionamento e Arquivos de Marcação"
+
+***
 
 ## Passos / Requisitos do Projeto:
+
+***
 
 ### 1. **Configuração do Repositório:**
 **[Crie um novo repositório no GitHub para o seu Wiki e clone-o para o seu ambiente de desenvolvimento local]**
@@ -139,7 +150,7 @@ A descrição (documentação) de como foi desenvolvido o blog(site) está defin
 ### 10. **Automatização do Processo:**
 **[Implemente automações usando scripts Python para atualizar automaticamente o blog quando novas postagens forem adicionadas (Opcional)]**
 
-A automatização  da atualização das páginas (posts) do site foi desenvolvida no arquivo "deplou.yml", ao realizar um commit na branch "develop", como mencionado anteriormente. Contudo, novas páginas não são automaticamente construidas simplesmente ao acrescentar novos arquivos markdown. Como item opcional, esse funcionalizada poderá ser adicionada futuramente ao projeto. 
+A automatização  da atualização das páginas (posts) do site foi desenvolvida no arquivo "deplou.yml", ao realizar um commit na branch "develop", como mencionado anteriormente. Contudo, novas páginas não são automaticamente construidas simplesmente ao acrescentar novos arquivos markdown. Como item opcional, essa funcionalidade poderá ser adicionada futuramente ao projeto. 
 
 ***
 
