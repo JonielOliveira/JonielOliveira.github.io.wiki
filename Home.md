@@ -17,7 +17,7 @@ Este projeto tem como finalidade aplicar todos os conhecimentos adquiridos duran
 ### 1. **Configuração do Repositório:**
 **[Crie um novo repositório no GitHub para o seu Wiki e clone-o para o seu ambiente de desenvolvimento local]**
 
-O repositório criado para este projeto é o: [{Repositório}](https://github.com/JonielOliveira/JonielOliveira.github.io). Além do repositório principal existe um fork do repositório dentro da organização [{Fork}](https://github.com/devops-wiki/JonielOliveira.github.io) cria pelos membros do grupo. Membros:
+O repositório criado para este projeto é o: [{Repositório}](https://github.com/JonielOliveira/JonielOliveira.github.io). Além do repositório principal existe um [{Fork}](https://github.com/devops-wiki/JonielOliveira.github.io) do repositório dentro da organização cria pelos membros do grupo. Membros:
 
 * [Fernando Hissataka](https://github.com/fhissataka)
 * [Joniel Oliveira](https://github.com/JonielOliveira)
