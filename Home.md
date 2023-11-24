@@ -86,6 +86,7 @@ Pela simplicidade do projeto, optou-se por utilizar apenas duas branchs para o f
 ### 6. **Personalização e Estilo:** 
 **[Personalize o estilo do blog usando CSS, criando uma aparência agradável (Isso fica a critério)]**
 
+Como descrito no item 2 (Estrutura Básica), a estilização do site foi realizada usando o Bootstrap. Além dos estilos definidos no Bootstrap o arquivo "style.css" contido no mesmo diretório é responsável por adicionar uma estilização extra.
 
 ***
 
