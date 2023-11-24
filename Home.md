@@ -25,6 +25,9 @@ A estrutura apresentada é a visualizada na Branch "develop". Na raiz do projeto
 
 * **[Diretório] .github/workflows:** diretório contendo o workflow "deploy.ml".
 
+    * **[Arquivo] deploy.ml:** arquivo responsável por realizar o deploy da site no GitHub Pages. Toda vez que um commit é realizado na branch "develop" o fluxo de trabalho é executado para atualizar os arquivos na branch "main". Portanto, ao atualizar um arquivo Markdown (conteúdo da página) e realizar o commit na "develop", automaticamente a branch "main" será atualizada com o novo conteúdo, permitindo a atualização no GitHub Pages.
+
+
 * **[Diretório] development:** principal diretório onde os arquivos de de desenvolvimento do blog estão armazenados.
 
 * **[Diretório] wiki:** diretório onde os arquivos desta wiki estão armazenados.
