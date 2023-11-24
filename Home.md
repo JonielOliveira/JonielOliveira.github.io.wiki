@@ -14,7 +14,8 @@ O repositório criado para este projeto é o: [{Repositório}](https://github.co
 
 ***
 
-2. **Estrutura Básica:** Configure a estrutura básica do projeto, incluindo a pasta de templates e recursos estáticos.
+### 2. **Estrutura Básica:** 
+**Configure a estrutura básica do projeto, incluindo a pasta de templates e recursos estáticos.**
 
 A estrutura básica aplicada ao projeto está apresentada na imagem abaixo:
 
