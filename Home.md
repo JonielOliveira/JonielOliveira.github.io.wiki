@@ -77,6 +77,8 @@ Esse requisito foi atendido utilizando as bibliotecas Python: os, flask e markdo
 ### 5. **Integração do Gitflow:**
 **[Configure um fluxo de trabalho com o Gitflow, que envolve a criação de branches para desenvolvimento, features e releases, para melhor organização e colaboração]**
 
+Pela simplicidade do projeto, optou-se por utilizar apenas duas branchs para o fluxo de trabalho. A branch **develop**, para o desenvolvimento e contrução das páginas e a branch **main**, onde é feito o deploy do projeto no qual é vinculado ao GitHub Pages.
+
 
 ***
 
