@@ -29,6 +29,12 @@ A estrutura apresentada é a visualizada na Branch "develop". Na raiz do projeto
 
 * **[Arquivo] requirements.txt:** utilizado para armazenar as informações ralativas as dependências necessárias para a instalação de um determinado módulo. Nesse projeto foi necessário a instalação de 3 módulos: Flask, Markdown2 e Frozen-Flask.
 
+* **[Diretório] .github/workflows:** diretório contendo o workflow "deploy.ml".
+
+* **[Diretório] development:** principal diretório onde os arquivos de de desenvolvimento do blog estão armazenados.
+
+* **[Diretório] wiki:** diretório onde os arquivos desta wiki estão armazenados.
+
 ***
 
 
