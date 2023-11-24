@@ -69,6 +69,7 @@ Como requesito opcional do projeto, optamos por não utilizar a leitura de dados
 ### 4. **Geração de Páginas:**
 **[Use a linguagem Python para ler os dados de um arquivo markdown e gerar páginas HTML estáticas para cada postagem do blog]**
 
+Esse requisito foi atendido utilizando as bibliotecas Python: os, flask e markdown2 no arquivo "app.py" e as bibliotecas: os, app e flask_frozen no arquivo "freeze.py". 
 
 ***
 
