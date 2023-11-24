@@ -35,11 +35,11 @@ A estrutura apresentada é a visualizada na Branch "develop". Na raiz do projeto
 
     * **[Diretório] static:** diretório com o conteúdo estático do site, respeitando o modelo definido ao utilizar o Flask.
         
-        * **[Diretório] css:** diretório com as folhas de estilos (.css) utilizadas para estilização do site. Nesse projeto é utilizado o Bootstrap realizando uma chamada interna do conteúdo, assim o arquivo (.css) do Bootstrap também está nesse diretório.
+        * **[Diretório] css:** diretório com as folhas de estilos (.css) utilizadas para estilização do site. Nesse projeto é utilizado o Bootstrap, realizando uma chamada interna do conteúdo, assim o arquivo (.css) do Bootstrap também está nesse diretório.
         
         * **[Diretório] img:** diretório com as imagens contidas no site.
 
-        * **[Diretório] js:** diretório com os arquivos JavaScript auxiliares para o funcionamento do Bootstrap.
+        * **[Diretório] js:** diretório com os arquivos JavaScript (.js) auxiliares para o funcionamento do Bootstrap.
 
 * **[Diretório] wiki:** diretório onde os arquivos desta wiki estão armazenados.
 
