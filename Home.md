@@ -29,7 +29,7 @@ A estrutura apresentada é a visualizada na Branch "develop". Na raiz do projeto
 
 * **[Diretório] development:** principal diretório onde os arquivos de de desenvolvimento do blog estão armazenados.
 
-    * **[Diretório] build:** diretório com o conteúdo gerado pelo Frask-Frozen. O Flask-Frozen é utilizado para criar as páginas estáticas a partir dos modelos (templates) do Flask. Nesses projeto é construído as páginas estáticas com os conteúdos dos diretórios "markdown" e "templates". "markdown" + "templates" -> "build"
+    * **[Diretório] build:** diretório com o conteúdo gerado pelo Frask-Frozen. O Flask-Frozen é utilizado para criar as páginas estáticas a partir dos modelos (templates) do Flask. Nesses projeto é construído as páginas estáticas com os conteúdos dos diretórios "markdown" e "templates". Portanto: "markdown" + "templates" -> "build"
 
 * **[Diretório] wiki:** diretório onde os arquivos desta wiki estão armazenados.
 
