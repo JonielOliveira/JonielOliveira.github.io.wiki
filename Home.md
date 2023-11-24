@@ -43,7 +43,9 @@ A estrutura apresentada é a visualizada na Branch "develop". Na raiz do projeto
 
     * **[Diretório] templates:** diretório com os templates (.html) renderizados pelo Flask. O conteúdo principal escrito em HTML está no arquivo "base.html". Os demais arquivos do diretório são extensões do arquivo "base.html".
 
+* **[Arquivo] app.py:** arquivo Python (.py) com definições de rotas e demais configurações para a construção das páginas dinamicamente pelo Flask.
 
+* **[Arquivo] freeze.py:** arquivo Python (.py) com as configurações e a execução do método freeze() do Flask-Frozen para a construção das páginas estáticas usando as páginas dinamicamente construídas no Flask.
 
 * **[Diretório] wiki:** diretório onde os arquivos desta wiki estão armazenados.
 
