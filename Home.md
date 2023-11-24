@@ -59,8 +59,9 @@ A estrutura apresentada é a visualizada na Branch "develop". Na raiz do projeto
 
 
 ### 3. **Criação de Postagens:** 
-**Crie um arquivo JSON para armazenar as informações gerais como titulo, descrição e autor.**
+**[Crie um arquivo JSON para armazenar as informações gerais como titulo, descrição e autor]**
 
+Como requesito opcional do projeto, optamos por não utilizar a leitura de dados por arquivos JSON (.json). Centralizamos a inserção de conteúdo nas páginas por meio dos arquivos Markdown (.md). 
 
 ***
 
