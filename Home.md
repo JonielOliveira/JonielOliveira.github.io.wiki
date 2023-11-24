@@ -21,6 +21,11 @@ A estrutura básica aplicada ao projeto está apresentada na imagem abaixo:
 
 ![Estrutura do Projeto](https://github.com/JonielOliveira/JonielOliveira.github.io/blob/develop/wiki/Estrutura_do_Projeto.png)
 
+A estrutura apresentada é a visualizada na Branch "develop". Na raiz do projeto estão os seguintes arquivos/diretórios:
+
+* **[Arquivo] .gitignore:** utilizado para definir quais arquivos/diretórios serão ignorados ao realizar a atualização do conteúdo para o repositório remoto. Nesse projeto o ".gitignore" está configurado para ignorar arquivos/diretórios criados para ambientes virtuais (venv) das máquinas locais.  
+
+
 
 ***
 
