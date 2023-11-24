@@ -129,7 +129,7 @@ Este requisito pode ser observado acessando: [GitHub Pages](https://jonielolivei
 ### 9. **Documentar como foi feito o procedimento:**
 **[O primeiro post no Wiki/blog deve ser uma documentação de como você pensou e quais os principais procedimentos que realizou para concluir essa atividade]**
 
-A descrição (documentação) de como foi desenvolvido o blog(site) está definida nesse projeto de forma separada do site. Portanto, para acessar essas informações deve-se direcionar para este Wiki.
+A descrição (documentação) de como foi desenvolvido o blog(site) está definida nesse projeto de forma separada do site. Portanto, para acessar essas informações deve-se direcionar para este Wiki. Em resumo:
 
 * **Documentação:** [Wiki](https://github.com/JonielOliveira/JonielOliveira.github.io/wiki/Home)
 * **Blog(site):** [GitHub Pages](https://jonieloliveira.github.io/)
@@ -139,55 +139,7 @@ A descrição (documentação) de como foi desenvolvido o blog(site) está defin
 ### 10. **Automatização do Processo:**
 **[Implemente automações usando scripts Python para atualizar automaticamente o blog quando novas postagens forem adicionadas (Opcional)]**
 
-'''
-
-name: Deploy
-
-on:
-  push:
-    branches: [ "develop" ]
-  pull_request:
-    branches: [ "main" ]
-permissions:
-  contents: write
-
-jobs:
-  deploy:
-    runs-on: ubuntu-latest
-
-    environment:
-      name: production
-      url: https://JonielOliveira.github.io/
-      # url: ${{ secrets.PAGE_URL }}
-
-    steps:
-    - name: Checkout Repository
-      uses: actions/checkout@v2
-
-    - name: Set up Python
-      uses: actions/setup-python@v2
-      with:
-        python-version: 3.9  # Versão desejada do Python
-
-    - name: Install Dependencies
-      run: |
-        python -m pip install --upgrade pip
-        pip install -r requirements.txt  # Substitua pelo nome do seu arquivo de requisitos
-
-    - name: Run freeze.py
-      run: |
-        python development/freeze.py  # Substitua pelo caminho e nome do seu arquivo freeze.py
-
-    - name: Deploy to GitHub Pages
-      uses: peaceiris/actions-gh-pages@v3
-      with:
-        publish_branch: main
-        github_token: ${{ secrets.GITHUB_TOKEN }}
-        publish_dir: ./development/build # Diretório gerado pelo freeze.py
-
-'''
-
-
+A automatização  da atualização das páginas (posts) do site foi desenvolvida no arquivo "deplou.yml", ao realizar um commit na branch "develop", como mencionado anteriormente. Contudo, novas páginas não são automaticamente construidas simplesmente ao acrescentar novos arquivos markdown. Como item opcional, esse funcionalizada poderá ser adicionada futuramente ao projeto. 
 
 ***
 
